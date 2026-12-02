@@ -1,5 +1,7 @@
 # Junior Silva
 
+[![English](https://img.shields.io/badge/English-CBA869?style=for-the-badge)](README.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-1F2937?style=for-the-badge)](README.pt-BR.md)
+
 **IT Analyst · Infrastructure, Networking & Automation** · Minas Gerais, Brazil
 
 Mid-level IT Analyst working across infrastructure, networking, information security and observability. I also build applications and automations that solve real problems, increasingly with AI inside them.
