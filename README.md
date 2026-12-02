@@ -20,7 +20,6 @@ Mid-level IT Analyst working across infrastructure, networking, information secu
 |---|---|---|
 | **NVRClip** *(private)* | Natural-language chat to pull video clips and snapshots from Intelbras NVRs on demand. | Portuguese rule parser with a Claude fallback, structured output validated with Zod |
 | [**context-guard**](https://github.com/jnrtxr/context-guard) | Claude Code skill that watches the context window and hands off to a new session with a STATUS.md. | Claude Code skills |
-| **Social media automation** *(private)* | Generates carousels, posts and narrated Reels for a law firm's Instagram, from news source to scheduled post. | Claude Code, neural text-to-speech |
 
 ### Projects
 
