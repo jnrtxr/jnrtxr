@@ -24,7 +24,6 @@ Mid-level IT Analyst working across infrastructure, networking, information secu
 ### Projects
 
 - **SignFlow** *(private)*: generates standardized email signatures from Microsoft Entra ID profiles and deploys them to Outlook / Exchange Online, with an Outlook add-in. Python, JavaScript.
-- **Fight Shorts Studio** *(private)*: interactive 3D/2D designer for MMA fight shorts. React, Three.js, .NET, PostgreSQL.
 - [**Template-Switch-Monitoring**](https://github.com/jnrtxr/Template-Switch-Monitoring) · [**Template-Gepon-Monitoring**](https://github.com/jnrtxr/Template-Gepon-Monitoring-): Zabbix templates for switch and GEPON VSOL monitoring via SNMP, with interface auto-discovery.
 - [**zabbix-esp32**](https://github.com/jnrtxr/zabbix-esp32) · [**spotify-esp32**](https://github.com/jnrtxr/spotify-esp32): ESP32 hardware projects, including a TFT display and web dashboard showing live Zabbix alerts. C++, Arduino.
 
