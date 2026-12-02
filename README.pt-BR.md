@@ -1,6 +1,6 @@
 # Junior Silva
 
-[![English](https://img.shields.io/badge/English-1F2937?style=for-the-badge)](README.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-CBA869?style=for-the-badge)](README.pt-BR.md)
+[![English](https://img.shields.io/badge/English-1F2937?style=for-the-badge)](https://github.com/jnrtxr) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-CBA869?style=for-the-badge)](README.pt-BR.md)
 
 **Analista de TI · Infraestrutura, Redes e Automação** · Minas Gerais, Brasil
 
