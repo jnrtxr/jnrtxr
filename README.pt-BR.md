@@ -59,7 +59,6 @@ Analista de TI Pleno, com experiência em infraestrutura, redes, segurança da i
 **Infraestrutura e virtualização**
 
 ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk1pY3Jvc29mdDwvdGl0bGU%2BPHBhdGggZD0iTTAgMHYxMS40MDhoMTEuNDA4VjB6bTEyLjU5NCAwdjExLjQwOEgyNFYwek0wIDEyLjU5NFYyNGgxMS40MDhWMTIuNTk0em0xMi41OTQgMFYyNEgyNFYxMi41OTR6Ii8%2BPC9zdmc%2B)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
